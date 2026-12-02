@@ -25,7 +25,7 @@ export default function App() {
       />
 
       <Text style={styles.name}>
-        Парафін Іван
+        Тарасюк Назар
       </Text>
 
       <Text style={styles.group}>
